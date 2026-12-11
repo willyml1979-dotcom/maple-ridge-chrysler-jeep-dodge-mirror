@@ -1,10 +1,28 @@
 {
   "dealership": "Maple Ridge Chrysler Jeep Dodge",
-  "generated_at": "2026-11-18T22:19:02",
-  "vehicle_count": 270,
+  "generated_at": "2026-12-10T19:32:37",
+  "vehicle_count": 267,
   "currency": "CAD",
   "note": "Index of vehicles published by AiOptics. Each vehicle links to its full detail page, which carries the complete structured data (odometer, trim, color, stock, etc.).",
   "vehicles": [
+    {
+      "name": "RAM 3500 2013 for salein Maple Ridge",
+      "vin": "3C63R3EL7DG556323",
+      "url": "https://willyml1979-dotcom.github.io/maple-ridge-chrysler-jeep-dodge-mirror/used/a8fbc97d78c3.html",
+      "condition": "used"
+    },
+    {
+      "name": "Jeep Wrangler 2014 for salein Maple Ridge",
+      "vin": "1C4BJWEG2EL213262",
+      "url": "https://willyml1979-dotcom.github.io/maple-ridge-chrysler-jeep-dodge-mirror/used/04bbceda8676.html",
+      "condition": "used"
+    },
+    {
+      "name": "GMC Sierra 3500 2015 for salein Maple Ridge",
+      "vin": "1GT424E86FF650054",
+      "url": "https://willyml1979-dotcom.github.io/maple-ridge-chrysler-jeep-dodge-mirror/used/c6ffbaac9688.html",
+      "condition": "used"
+    },
     {
       "name": "Dodge Challenger 2016 for salein Maple Ridge",
       "vin": "2C3CDZC95GH358706",
@@ -12,15 +30,21 @@
       "condition": "used"
     },
     {
-      "name": "GMC Canyon 2017 for salein Maple Ridge",
-      "vin": "1GTG6CEN8H1224013",
-      "url": "https://willyml1979-dotcom.github.io/maple-ridge-chrysler-jeep-dodge-mirror/used/f81e13b01022.html",
+      "name": "RAM 1500 2016 for salein Maple Ridge",
+      "vin": "3C6JR7AT9GG310320",
+      "url": "https://willyml1979-dotcom.github.io/maple-ridge-chrysler-jeep-dodge-mirror/used/9017a15e1a71.html",
       "condition": "used"
     },
     {
-      "name": "Jeep Wrangler 2017 for salein Maple Ridge",
-      "vin": "1C4BJWEG7HL628257",
-      "url": "https://willyml1979-dotcom.github.io/maple-ridge-chrysler-jeep-dodge-mirror/used/33883a655829.html",
+      "name": "Dodge Challenger 2017 for salein Maple Ridge",
+      "vin": "2C3CDZBT6HH629013",
+      "url": "https://willyml1979-dotcom.github.io/maple-ridge-chrysler-jeep-dodge-mirror/used/11221c33c1b8.html",
+      "condition": "used"
+    },
+    {
+      "name": "GMC Canyon 2017 for salein Maple Ridge",
+      "vin": "1GTG6CEN8H1224013",
+      "url": "https://willyml1979-dotcom.github.io/maple-ridge-chrysler-jeep-dodge-mirror/used/f81e13b01022.html",
       "condition": "used"
     },
     {
@@ -36,27 +60,9 @@
       "condition": "used"
     },
     {
-      "name": "Audi Q5 2018 for salein Maple Ridge",
-      "vin": "WA1ANAFY7J2003521",
-      "url": "https://willyml1979-dotcom.github.io/maple-ridge-chrysler-jeep-dodge-mirror/used/2b29f7154e6f.html",
-      "condition": "used"
-    },
-    {
-      "name": "Dodge Challenger 2018 for salein Maple Ridge",
-      "vin": "2C3CDZAG2JH296920",
-      "url": "https://willyml1979-dotcom.github.io/maple-ridge-chrysler-jeep-dodge-mirror/used/0436876a01ed.html",
-      "condition": "used"
-    },
-    {
-      "name": "Ford EcoSport 2018 for salein Maple Ridge",
-      "vin": "MAJ3P1TE6JC240262",
-      "url": "https://willyml1979-dotcom.github.io/maple-ridge-chrysler-jeep-dodge-mirror/used/87360239ad01.html",
-      "condition": "used"
-    },
-    {
-      "name": "Ford F-150 2018 for salein Maple Ridge",
-      "vin": "1FTEX1CB9JKE10886",
-      "url": "https://willyml1979-dotcom.github.io/maple-ridge-chrysler-jeep-dodge-mirror/used/a0b085a332f4.html",
+      "name": "Toyota 86 2017 for salein Maple Ridge",
+      "vin": "JF1ZNAA1XH8701332",
+      "url": "https://willyml1979-dotcom.github.io/maple-ridge-chrysler-jeep-dodge-mirror/used/818d00f936f0.html",
       "condition": "used"
     },
     {
@@ -108,9 +114,21 @@
       "condition": "used"
     },
     {
-      "name": "Jeep Grand Cherokee 2020 for salein Maple Ridge",
-      "vin": "1C4RJFDJ2LC376941",
-      "url": "https://willyml1979-dotcom.github.io/maple-ridge-chrysler-jeep-dodge-mirror/used/bc33c87fee7f.html",
+      "name": "Honda CR-V 2020 for salein Maple Ridge",
+      "vin": "2HKRW2H40LH231660",
+      "url": "https://willyml1979-dotcom.github.io/maple-ridge-chrysler-jeep-dodge-mirror/used/372f3858ee26.html",
+      "condition": "used"
+    },
+    {
+      "name": "Jeep Compass 2020 for salein Maple Ridge",
+      "vin": "3C4NJDBB6LT101396",
+      "url": "https://willyml1979-dotcom.github.io/maple-ridge-chrysler-jeep-dodge-mirror/used/882457bc2583.html",
+      "condition": "used"
+    },
+    {
+      "name": "Kia Sportage 2020 for salein Maple Ridge",
+      "vin": "KNDPNCAC3L7777942",
+      "url": "https://willyml1979-dotcom.github.io/maple-ridge-chrysler-jeep-dodge-mirror/used/3687c2ed48d4.html",
       "condition": "used"
     },
     {
@@ -120,9 +138,27 @@
       "condition": "used"
     },
     {
+      "name": "RAM 2500 2020 for salein Maple Ridge",
+      "vin": "3C6TR5EJ9LG244710",
+      "url": "https://willyml1979-dotcom.github.io/maple-ridge-chrysler-jeep-dodge-mirror/used/5f2f5a230f5a.html",
+      "condition": "used"
+    },
+    {
+      "name": "Chevrolet Malibu 2021 for salein Maple Ridge",
+      "vin": "1G1ZD5ST0MF029588",
+      "url": "https://willyml1979-dotcom.github.io/maple-ridge-chrysler-jeep-dodge-mirror/used/71872fb2071c.html",
+      "condition": "used"
+    },
+    {
       "name": "Dodge Charger 2021 for salein Maple Ridge",
       "vin": "2C3CDXHGXMH571898",
       "url": "https://willyml1979-dotcom.github.io/maple-ridge-chrysler-jeep-dodge-mirror/used/5343c7e1d492.html",
+      "condition": "used"
+    },
+    {
+      "name": "Ford F-150 2021 for salein Maple Ridge",
+      "vin": "1FTFW1E88MFA63640",
+      "url": "https://willyml1979-dotcom.github.io/maple-ridge-chrysler-jeep-dodge-mirror/used/d8abd39d2e23.html",
       "condition": "used"
     },
     {
@@ -132,9 +168,45 @@
       "condition": "used"
     },
     {
+      "name": "Jeep Wrangler 2021 for salein Maple Ridge",
+      "vin": "1C4HJXDG4MW542799",
+      "url": "https://willyml1979-dotcom.github.io/maple-ridge-chrysler-jeep-dodge-mirror/used/322773c34aa5.html",
+      "condition": "used"
+    },
+    {
+      "name": "RAM 1500 2021 for salein Maple Ridge",
+      "vin": "1C6SRFLM4MN518676",
+      "url": "https://willyml1979-dotcom.github.io/maple-ridge-chrysler-jeep-dodge-mirror/used/a2562e94ba03.html",
+      "condition": "used"
+    },
+    {
+      "name": "Chevrolet Equinox 2022 for salein Maple Ridge",
+      "vin": "3GNAXUEV1NL273462",
+      "url": "https://willyml1979-dotcom.github.io/maple-ridge-chrysler-jeep-dodge-mirror/used/84ff466c19a9.html",
+      "condition": "used"
+    },
+    {
       "name": "Chevrolet Spark 2022 for salein Maple Ridge",
       "vin": "KL8CD6SA4NC022737",
       "url": "https://willyml1979-dotcom.github.io/maple-ridge-chrysler-jeep-dodge-mirror/used/b0e3c989c95e.html",
+      "condition": "used"
+    },
+    {
+      "name": "Chrysler Grand Caravan 2022 for salein Maple Ridge",
+      "vin": "2C4RC1ZG4NR108221",
+      "url": "https://willyml1979-dotcom.github.io/maple-ridge-chrysler-jeep-dodge-mirror/used/2f791480cac8.html",
+      "condition": "used"
+    },
+    {
+      "name": "Dodge Durango 2022 for salein Maple Ridge",
+      "vin": "1C4RDJEG4NC209092",
+      "url": "https://willyml1979-dotcom.github.io/maple-ridge-chrysler-jeep-dodge-mirror/used/16c6d9d72eb2.html",
+      "condition": "used"
+    },
+    {
+      "name": "Ford Edge 2022 for salein Maple Ridge",
+      "vin": "2FMPK4K98NBA79947",
+      "url": "https://willyml1979-dotcom.github.io/maple-ridge-chrysler-jeep-dodge-mirror/used/fca13be8ac12.html",
       "condition": "used"
     },
     {
@@ -168,15 +240,15 @@
       "condition": "used"
     },
     {
-      "name": "Hyundai Elantra 2023 for salein Maple Ridge",
-      "vin": "KMHLM4AG2PU537844",
-      "url": "https://willyml1979-dotcom.github.io/maple-ridge-chrysler-jeep-dodge-mirror/used/7f2aeef62b26.html",
+      "name": "Honda HR-V 2023 for salein Maple Ridge",
+      "vin": "3CZRZ1H3XPM101193",
+      "url": "https://willyml1979-dotcom.github.io/maple-ridge-chrysler-jeep-dodge-mirror/used/379b027a349f.html",
       "condition": "used"
     },
     {
-      "name": "Jeep Grand Cherokee 2023 for salein Maple Ridge",
-      "vin": "1C4RJHAG0PC509111",
-      "url": "https://willyml1979-dotcom.github.io/maple-ridge-chrysler-jeep-dodge-mirror/used/4b7523ebacce.html",
+      "name": "Hyundai Elantra 2023 for salein Maple Ridge",
+      "vin": "KMHLM4AG2PU537844",
+      "url": "https://willyml1979-dotcom.github.io/maple-ridge-chrysler-jeep-dodge-mirror/used/7f2aeef62b26.html",
       "condition": "used"
     },
     {
@@ -216,6 +288,18 @@
       "condition": "used"
     },
     {
+      "name": "Jeep Grand Cherokee 2024 for salein Maple Ridge",
+      "vin": "1C4RJHBG0RC702733",
+      "url": "https://willyml1979-dotcom.github.io/maple-ridge-chrysler-jeep-dodge-mirror/used/312583f910dd.html",
+      "condition": "used"
+    },
+    {
+      "name": "Kia EV9 2024 for salein Maple Ridge",
+      "vin": "KNDADFS59R6036588",
+      "url": "https://willyml1979-dotcom.github.io/maple-ridge-chrysler-jeep-dodge-mirror/used/4217b98728a8.html",
+      "condition": "used"
+    },
+    {
       "name": "Kia Forte 2024 for salein Maple Ridge",
       "vin": "3KPF34AD6RE833719",
       "url": "https://willyml1979-dotcom.github.io/maple-ridge-chrysler-jeep-dodge-mirror/used/5e404b428303.html",
@@ -246,12 +330,6 @@
       "condition": "used"
     },
     {
-      "name": "RAM 2500 2024 for salein Maple Ridge",
-      "vin": "3C6UR5EL6RG292275",
-      "url": "https://willyml1979-dotcom.github.io/maple-ridge-chrysler-jeep-dodge-mirror/used/25ecd443b13e.html",
-      "condition": "used"
-    },
-    {
       "name": "RAM 3500 2024 for salein Maple Ridge",
       "vin": "3C63R3EL2RG121443",
       "url": "https://willyml1979-dotcom.github.io/maple-ridge-chrysler-jeep-dodge-mirror/used/8e2818c68bcf.html",
@@ -261,12 +339,6 @@
       "name": "RAM 5500 Chassis 2024 for salein Maple Ridge",
       "vin": "3C7WRMBL0RG350058",
       "url": "https://willyml1979-dotcom.github.io/maple-ridge-chrysler-jeep-dodge-mirror/used/d2d9cc2fbb4c.html",
-      "condition": "used"
-    },
-    {
-      "name": "Subaru Crosstrek 2024 for salein Maple Ridge",
-      "vin": "4S4GUHU62R3831720",
-      "url": "https://willyml1979-dotcom.github.io/maple-ridge-chrysler-jeep-dodge-mirror/used/563b84939ecb.html",
       "condition": "used"
     },
     {
@@ -285,12 +357,6 @@
       "name": "Chevrolet TrailBlazer 2025 for salein Maple Ridge",
       "vin": "KL79MNSL9SB032546",
       "url": "https://willyml1979-dotcom.github.io/maple-ridge-chrysler-jeep-dodge-mirror/used/4f7b3609759d.html",
-      "condition": "used"
-    },
-    {
-      "name": "Chevrolet Trax 2025 for salein Maple Ridge",
-      "vin": "KL77LHE24SC163702",
-      "url": "https://willyml1979-dotcom.github.io/maple-ridge-chrysler-jeep-dodge-mirror/used/abb0e4508ba7.html",
       "condition": "used"
     },
     {
@@ -354,12 +420,6 @@
       "condition": "used"
     },
     {
-      "name": "Jeep Wrangler 2025 for salein Maple Ridge",
-      "vin": "1C4PJXAN5SW645824",
-      "url": "https://willyml1979-dotcom.github.io/maple-ridge-chrysler-jeep-dodge-mirror/used/ca9b942c753d.html",
-      "condition": "used"
-    },
-    {
       "name": "Kia Seltos 2025 for salein Maple Ridge",
       "vin": "KNDEUCAA1S7762332",
       "url": "https://willyml1979-dotcom.github.io/maple-ridge-chrysler-jeep-dodge-mirror/used/e209ed4c6749.html",
@@ -369,12 +429,6 @@
       "name": "Kia Sportage 2025 for salein Maple Ridge",
       "vin": "KNDPUCDF8S7393632",
       "url": "https://willyml1979-dotcom.github.io/maple-ridge-chrysler-jeep-dodge-mirror/used/e734b1477a6c.html",
-      "condition": "used"
-    },
-    {
-      "name": "Mazda CX-5 2025 for salein Maple Ridge",
-      "vin": "JM3KFBCL4S0558985",
-      "url": "https://willyml1979-dotcom.github.io/maple-ridge-chrysler-jeep-dodge-mirror/used/411b52cfa517.html",
       "condition": "used"
     },
     {
@@ -432,9 +486,21 @@
       "condition": "used"
     },
     {
+      "name": "Jeep Compass 2026 for salein Maple Ridge",
+      "vin": "3C4NJDAN3TT153788",
+      "url": "https://willyml1979-dotcom.github.io/maple-ridge-chrysler-jeep-dodge-mirror/used/74e5df4f2e02.html",
+      "condition": "used"
+    },
+    {
       "name": "Jeep Wrangler 2026 for salein Maple Ridge",
       "vin": "1C4PJXDG3TW175808",
       "url": "https://willyml1979-dotcom.github.io/maple-ridge-chrysler-jeep-dodge-mirror/used/062602dd74c0.html",
+      "condition": "used"
+    },
+    {
+      "name": "Mazda CX-90 MHEV 2026 for salein Maple Ridge",
+      "vin": "JM3KKDHD8T1378025",
+      "url": "https://willyml1979-dotcom.github.io/maple-ridge-chrysler-jeep-dodge-mirror/used/d1de49c9a224.html",
       "condition": "used"
     },
     {
@@ -447,6 +513,18 @@
       "name": "RAM 1500 2026 for salein Maple Ridge",
       "vin": "1C6SRFGP1TN363233",
       "url": "https://willyml1979-dotcom.github.io/maple-ridge-chrysler-jeep-dodge-mirror/used/ce1189b3d44e.html",
+      "condition": "used"
+    },
+    {
+      "name": "RAM 3500 2026 for salein Maple Ridge",
+      "vin": "3C63R3HL7TG216325",
+      "url": "https://willyml1979-dotcom.github.io/maple-ridge-chrysler-jeep-dodge-mirror/used/a9cd28ad3333.html",
+      "condition": "used"
+    },
+    {
+      "name": "Chrysler Pacifica 2027 for salein Maple Ridge",
+      "vin": "2C4RC1BG0VR565330",
+      "url": "https://willyml1979-dotcom.github.io/maple-ridge-chrysler-jeep-dodge-mirror/used/33055be3d64d.html",
       "condition": "used"
     },
     {
@@ -638,30 +716,30 @@
       "condition": "new"
     },
     {
-      "name": "2008 Jeep Wrangler Xin Maple Ridge",
-      "vin": "1J4FA24118L557719",
-      "url": "https://willyml1979-dotcom.github.io/maple-ridge-chrysler-jeep-dodge-mirror/used/a6f84bc96246.html",
-      "year": 2008,
+      "name": "2014 Jeep Wrangler Saharain Maple Ridge",
+      "vin": "1C4BJWEG2EL213262",
+      "url": "https://willyml1979-dotcom.github.io/maple-ridge-chrysler-jeep-dodge-mirror/used/4a44b96f4d8a.html",
+      "year": 2014,
       "make": "Jeep",
       "model": "Wrangler",
       "condition": "used"
     },
     {
-      "name": "2008 Jeep Wrangler ",
-      "vin": "1J4FA24118L557719",
-      "url": "https://willyml1979-dotcom.github.io/maple-ridge-chrysler-jeep-dodge-mirror/used/aee2e86bf169.html",
-      "year": 2008,
-      "make": "Jeep",
-      "model": "Wrangler",
+      "name": "2016 RAM 1500 Expressin Maple Ridge",
+      "vin": "3C6JR7AT9GG310320",
+      "url": "https://willyml1979-dotcom.github.io/maple-ridge-chrysler-jeep-dodge-mirror/used/8a4a5e6c795d.html",
+      "year": 2016,
+      "make": "RAM",
+      "model": "1500",
       "condition": "used"
     },
     {
-      "name": "2017 Jeep Wrangler Sahara | 3.6L V6 | AC | NAVIGATION | TPMSin Maple Ridge",
-      "vin": "1C4BJWEG7HL628257",
-      "url": "https://willyml1979-dotcom.github.io/maple-ridge-chrysler-jeep-dodge-mirror/used/c114c058e828.html",
+      "name": "2017 Dodge Challenger R/T Shakerin Maple Ridge",
+      "vin": "2C3CDZBT6HH629013",
+      "url": "https://willyml1979-dotcom.github.io/maple-ridge-chrysler-jeep-dodge-mirror/used/582eb7c2f718.html",
       "year": 2017,
-      "make": "Jeep",
-      "model": "Wrangler",
+      "make": "Dodge",
+      "model": "Challenger",
       "condition": "used"
     },
     {
@@ -685,15 +763,6 @@
       "condition": "used"
     },
     {
-      "name": "2018 Dodge Challenger SXT Plusin Maple Ridge",
-      "vin": "2C3CDZAG2JH296920",
-      "url": "https://willyml1979-dotcom.github.io/maple-ridge-chrysler-jeep-dodge-mirror/used/6af5812ff557.html",
-      "year": 2018,
-      "make": "Dodge",
-      "model": "Challenger",
-      "condition": "used"
-    },
-    {
       "name": "2019 Jeep Compass North | 4X4 | HEATED SEATS | HEATED MIRRORS | HEATED STEERING | APPLE CARPLAYin Maple Ridge",
       "vin": "3C4NJDBB8KT674265",
       "url": "https://willyml1979-dotcom.github.io/maple-ridge-chrysler-jeep-dodge-mirror/used/d9a20de44a6d.html",
@@ -712,26 +781,6 @@
       "condition": "used"
     },
     {
-      "name": "2020 Dodge Durango GT AWD | 3.6L V6 | Sunroof | 2ND Row Bench Seats w/ Rear DVD Entertainment | Heated Front Seatsin Maple Ridge",
-      "vin": "1C4RDJDG1LC318737",
-      "url": "https://willyml1979-dotcom.github.io/maple-ridge-chrysler-jeep-dodge-mirror/used/018f1c971ef3.html",
-      "year": 2020,
-      "make": "Dodge",
-      "model": "Durango",
-      "condition": "used"
-    },
-    {
-      "name": "2020 Dodge Durango ",
-      "vin": "1C4RDJDG1LC318737",
-      "url": "https://willyml1979-dotcom.github.io/maple-ridge-chrysler-jeep-dodge-mirror/used/8b248a68f2ef.html",
-      "year": 2020,
-      "make": "Dodge",
-      "model": "Durango",
-      "condition": "used",
-      "price": 28047.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2020 Jeep Compass Altitudein Maple Ridge",
       "vin": "3C4NJDBB6LT101396",
       "url": "https://willyml1979-dotcom.github.io/maple-ridge-chrysler-jeep-dodge-mirror/used/4ad13cff4a7d.html",
@@ -739,48 +788,6 @@
       "make": "Jeep",
       "model": "Compass",
       "condition": "used"
-    },
-    {
-      "name": "2020 Jeep Compass ",
-      "vin": "3C4NJDBB6LT101396",
-      "url": "https://willyml1979-dotcom.github.io/maple-ridge-chrysler-jeep-dodge-mirror/used/882457bc2583.html",
-      "year": 2020,
-      "make": "Jeep",
-      "model": "Compass",
-      "condition": "used",
-      "price": 20087.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2020 Kia Sportage ",
-      "vin": "KNDPNCAC3L7777942",
-      "url": "https://willyml1979-dotcom.github.io/maple-ridge-chrysler-jeep-dodge-mirror/used/3687c2ed48d4.html",
-      "year": 2020,
-      "make": "Kia",
-      "model": "Sportage",
-      "condition": "used",
-      "price": 16582.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2020 RAM 1500 Rebel | 3.0L V6 Diesel | Sunroof | Blind Spot Detection | Leather Seats | 12 Inch Touchscreenin Maple Ridge",
-      "vin": "1C6SRFLM2LN205446",
-      "url": "https://willyml1979-dotcom.github.io/maple-ridge-chrysler-jeep-dodge-mirror/used/17aaf5841d01.html",
-      "year": 2020,
-      "make": "RAM",
-      "model": "1500",
-      "condition": "used"
-    },
-    {
-      "name": "2020 RAM 1500 ",
-      "vin": "1C6SRFLM2LN205446",
-      "url": "https://willyml1979-dotcom.github.io/maple-ridge-chrysler-jeep-dodge-mirror/used/e82819cf6e89.html",
-      "year": 2020,
-      "make": "RAM",
-      "model": "1500",
-      "condition": "used",
-      "price": 37226.0,
-      "price_currency": "CAD"
     },
     {
       "name": "2020 RAM 1500 Classic Expressin Maple Ridge",
@@ -792,17 +799,6 @@
       "condition": "used"
     },
     {
-      "name": "2021 Chevrolet Malibu ",
-      "vin": "1G1ZD5ST4MF035233",
-      "url": "https://willyml1979-dotcom.github.io/maple-ridge-chrysler-jeep-dodge-mirror/used/71872fb2071c.html",
-      "year": 2021,
-      "make": "Chevrolet",
-      "model": "Malibu",
-      "condition": "used",
-      "price": 13098.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2021 Dodge Charger GT | Blacktop Package | Heated Front Seats | Heated Steering Wheel | Power Sunroofin Maple Ridge",
       "vin": "2C3CDXHGXMH571898",
       "url": "https://willyml1979-dotcom.github.io/maple-ridge-chrysler-jeep-dodge-mirror/used/48268c3dcdbb.html",
@@ -810,17 +806,6 @@
       "make": "Dodge",
       "model": "Charger",
       "condition": "used"
-    },
-    {
-      "name": "2021 Ford F-150 ",
-      "vin": "1FTFW1ED0MFB65303",
-      "url": "https://willyml1979-dotcom.github.io/maple-ridge-chrysler-jeep-dodge-mirror/used/d8abd39d2e23.html",
-      "year": 2021,
-      "make": "Ford",
-      "model": "F-150",
-      "condition": "used",
-      "price": 38586.0,
-      "price_currency": "CAD"
     },
     {
       "name": "2021 Jeep Grand Cherokee Limitedin Maple Ridge",
@@ -832,79 +817,22 @@
       "condition": "used"
     },
     {
-      "name": "2021 Jeep Wrangler ",
-      "vin": "1C4HJXFGXMW548684",
-      "url": "https://willyml1979-dotcom.github.io/maple-ridge-chrysler-jeep-dodge-mirror/used/322773c34aa5.html",
+      "name": "2021 Jeep Wrangler Unlimited Willysin Maple Ridge",
+      "vin": "1C4HJXDG4MW542799",
+      "url": "https://willyml1979-dotcom.github.io/maple-ridge-chrysler-jeep-dodge-mirror/used/5adcf176812f.html",
       "year": 2021,
       "make": "Jeep",
       "model": "Wrangler",
-      "condition": "used",
-      "price": 39087.0,
-      "price_currency": "CAD"
+      "condition": "used"
     },
     {
-      "name": "2021 RAM 1500 ",
-      "vin": "1C6SRFLM0MN613851",
-      "url": "https://willyml1979-dotcom.github.io/maple-ridge-chrysler-jeep-dodge-mirror/used/a2562e94ba03.html",
-      "year": 2021,
-      "make": "RAM",
-      "model": "1500",
-      "condition": "used",
-      "price": 38593.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2022 Buick Encore GX ",
-      "vin": "KL4MMESL7NB124024",
-      "url": "https://willyml1979-dotcom.github.io/maple-ridge-chrysler-jeep-dodge-mirror/used/c5e18f4ca5ca.html",
-      "year": 2022,
-      "make": "Buick",
-      "model": "Encore GX",
-      "condition": "used",
-      "price": 21996.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2022 Chevrolet Equinox ",
-      "vin": "3GNAXUEV1NL273462",
-      "url": "https://willyml1979-dotcom.github.io/maple-ridge-chrysler-jeep-dodge-mirror/used/84ff466c19a9.html",
-      "year": 2022,
-      "make": "Chevrolet",
-      "model": "Equinox",
-      "condition": "used",
-      "price": 23495.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2022 Chrysler Grand Caravan SXTin Maple Ridge",
+      "name": "2022 Chrysler Grand Caravan SXT | Great Family Vehicle | Remote Start | Back-up Camera | Power Liftgatein Maple Ridge",
       "vin": "2C4RC1ZG4NR108221",
       "url": "https://willyml1979-dotcom.github.io/maple-ridge-chrysler-jeep-dodge-mirror/used/701b474fa5af.html",
       "year": 2022,
       "make": "Chrysler",
       "model": "Grand Caravan",
       "condition": "used"
-    },
-    {
-      "name": "2022 Chrysler Grand Caravan ",
-      "vin": "2C4RC1ZG4NR108221",
-      "url": "https://willyml1979-dotcom.github.io/maple-ridge-chrysler-jeep-dodge-mirror/used/2f791480cac8.html",
-      "year": 2022,
-      "make": "Chrysler",
-      "model": "Grand Caravan",
-      "condition": "used",
-      "price": 29948.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2022 Ford Edge ",
-      "vin": "2FMPK4K98NBA79947",
-      "url": "https://willyml1979-dotcom.github.io/maple-ridge-chrysler-jeep-dodge-mirror/used/fca13be8ac12.html",
-      "year": 2022,
-      "make": "Ford",
-      "model": "Edge",
-      "condition": "used",
-      "price": 25593.0,
-      "price_currency": "CAD"
     },
     {
       "name": "2022 Jeep Compass Limited | Sunroof | Heated Leather Seats | Remote start | Advanced Brake Asst. |in Maple Ridge",
@@ -945,9 +873,9 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2022 Jeep Wrangler Willys Sportin Maple Ridge",
-      "vin": "1C4GJXAN3NW262940",
-      "url": "https://willyml1979-dotcom.github.io/maple-ridge-chrysler-jeep-dodge-mirror/used/af047f7e82ea.html",
+      "name": "2022 Jeep Wrangler Unlimited Saharain Maple Ridge",
+      "vin": "1C4HJXENXNW103993",
+      "url": "https://willyml1979-dotcom.github.io/maple-ridge-chrysler-jeep-dodge-mirror/used/7e84d21b4d37.html",
       "year": 2022,
       "make": "Jeep",
       "model": "Wrangler",
@@ -976,35 +904,13 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2023 Chevrolet Equinox ",
-      "vin": "3GNAXUEG0PL245544",
-      "url": "https://willyml1979-dotcom.github.io/maple-ridge-chrysler-jeep-dodge-mirror/used/ec2a4dacecf7.html",
-      "year": 2023,
-      "make": "Chevrolet",
-      "model": "Equinox",
-      "condition": "used",
-      "price": 23996.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2023 Dodge Hornet GT | One Owner | No Accidents | All-wheel drive | Remote Start |in Maple Ridge",
-      "vin": "ZACNDFAN1P3A05517",
-      "url": "https://willyml1979-dotcom.github.io/maple-ridge-chrysler-jeep-dodge-mirror/used/7762b5c76882.html",
-      "year": 2023,
-      "make": "Dodge",
-      "model": "Hornet",
+      "name": "2022 RAM 1500 Classic Express | Hemi | No Accidents | Low KMSin Maple Ridge",
+      "vin": "3C6RR7KT7NG258555",
+      "url": "https://willyml1979-dotcom.github.io/maple-ridge-chrysler-jeep-dodge-mirror/used/fb88ece4caa3.html",
+      "year": 2022,
+      "make": "RAM",
+      "model": "1500 Classic",
       "condition": "used"
-    },
-    {
-      "name": "2023 Dodge Hornet ",
-      "vin": "ZACNDFAN1P3A05517",
-      "url": "https://willyml1979-dotcom.github.io/maple-ridge-chrysler-jeep-dodge-mirror/used/b834747a4775.html",
-      "year": 2023,
-      "make": "Dodge",
-      "model": "Hornet",
-      "condition": "used",
-      "price": 21098.0,
-      "price_currency": "CAD"
     },
     {
       "name": "2023 Jeep Gladiator ",
@@ -1016,15 +922,6 @@
       "condition": "used",
       "price": 38086.0,
       "price_currency": "CAD"
-    },
-    {
-      "name": "2023 Jeep Grand Cherokee Laredoin Maple Ridge",
-      "vin": "1C4RJHAG0PC509111",
-      "url": "https://willyml1979-dotcom.github.io/maple-ridge-chrysler-jeep-dodge-mirror/used/ff67ffb31c06.html",
-      "year": 2023,
-      "make": "Jeep",
-      "model": "Grand Cherokee",
-      "condition": "used"
     },
     {
       "name": "2023 Jeep Grand Cherokee 4xe ",
@@ -1060,9 +957,18 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2023 RAM 1500 Classic Express | Night Edition | 3.6L V6 | Remote Start | Heated Seats & Wheel | Apple CarPlayin Maple Ridge",
-      "vin": "3C6RR7KG1PG681671",
-      "url": "https://willyml1979-dotcom.github.io/maple-ridge-chrysler-jeep-dodge-mirror/used/1a06113c4a4a.html",
+      "name": "2023 RAM 1500 Classic SLTin Maple Ridge",
+      "vin": "3C6RR7LG4PG680433",
+      "url": "https://willyml1979-dotcom.github.io/maple-ridge-chrysler-jeep-dodge-mirror/used/c55c541509e2.html",
+      "year": 2023,
+      "make": "RAM",
+      "model": "1500 Classic",
+      "condition": "used"
+    },
+    {
+      "name": "2023 RAM 1500 Classic SLTin Maple Ridge",
+      "vin": "3C6RR7LG3PG680410",
+      "url": "https://willyml1979-dotcom.github.io/maple-ridge-chrysler-jeep-dodge-mirror/used/875749bf153e.html",
       "year": 2023,
       "make": "RAM",
       "model": "1500 Classic",
@@ -1090,6 +996,24 @@
       "name": "2023 RAM 1500 Classic SLTin Maple Ridge",
       "vin": "3C6RR7LG1PG680454",
       "url": "https://willyml1979-dotcom.github.io/maple-ridge-chrysler-jeep-dodge-mirror/used/daba0cfeca1a.html",
+      "year": 2023,
+      "make": "RAM",
+      "model": "1500 Classic",
+      "condition": "used"
+    },
+    {
+      "name": "2023 RAM 1500 Classic SLT | Hemi | 6 Passenger | Back-up Camerain Maple Ridge",
+      "vin": "3C6RR7LT4PG678727",
+      "url": "https://willyml1979-dotcom.github.io/maple-ridge-chrysler-jeep-dodge-mirror/used/0110ed757a32.html",
+      "year": 2023,
+      "make": "RAM",
+      "model": "1500 Classic",
+      "condition": "used"
+    },
+    {
+      "name": "2023 RAM 1500 Classic SLT | Hemi | Towing Power!in Maple Ridge",
+      "vin": "3C6RR7LT2PG678774",
+      "url": "https://willyml1979-dotcom.github.io/maple-ridge-chrysler-jeep-dodge-mirror/used/8eb49b49d5f7.html",
       "year": 2023,
       "make": "RAM",
       "model": "1500 Classic",
@@ -1337,15 +1261,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2025 Jeep Wrangler Sportin Maple Ridge",
-      "vin": "1C4PJXAN5SW645824",
-      "url": "https://willyml1979-dotcom.github.io/maple-ridge-chrysler-jeep-dodge-mirror/used/f7d4f9fa1d0f.html",
-      "year": 2025,
-      "make": "Jeep",
-      "model": "Wrangler",
-      "condition": "used"
-    },
-    {
       "name": "2025 Jeep Grand Cherokee L ",
       "vin": "1C4RJKAGXS8640569",
       "url": "https://willyml1979-dotcom.github.io/maple-ridge-chrysler-jeep-dodge-mirror/new/5020dec32c4f.html",
@@ -1485,6 +1400,15 @@
       "condition": "new",
       "price": 79565.0,
       "price_currency": "CAD"
+    },
+    {
+      "name": "2026 Jeep Compass Sport 4X4in Maple Ridge",
+      "vin": "3C4NJDAN8TT153799",
+      "url": "https://willyml1979-dotcom.github.io/maple-ridge-chrysler-jeep-dodge-mirror/used/e9a07baf198f.html",
+      "year": 2026,
+      "make": "Jeep",
+      "model": "Compass",
+      "condition": "used"
     },
     {
       "name": "2026 Jeep Cherokee ",
@@ -1987,26 +1911,6 @@
       "model": "Wrangler",
       "condition": "new",
       "price": 46093.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Mazda CX-90 MHEV ",
-      "vin": "JM3KKDHD8T1378025",
-      "url": "https://willyml1979-dotcom.github.io/maple-ridge-chrysler-jeep-dodge-mirror/used/d1de49c9a224.html",
-      "year": 2026,
-      "make": "Mazda",
-      "model": "CX-90 MHEV",
-      "condition": "used"
-    },
-    {
-      "name": "2026 RAM 3500 ",
-      "vin": "3C63R3HL7TG216325",
-      "url": "https://willyml1979-dotcom.github.io/maple-ridge-chrysler-jeep-dodge-mirror/used/a9cd28ad3333.html",
-      "year": 2026,
-      "make": "RAM",
-      "model": "3500",
-      "condition": "used",
-      "price": 70996.0,
       "price_currency": "CAD"
     },
     {
