@@ -1,7 +1,7 @@
 {
   "dealership": "Maple Ridge Chrysler Jeep Dodge",
-  "generated_at": "2026-12-10T19:32:37",
-  "vehicle_count": 267,
+  "generated_at": "2026-12-10T19:52:18",
+  "vehicle_count": 270,
   "currency": "CAD",
   "note": "Index of vehicles published by AiOptics. Each vehicle links to its full detail page, which carries the complete structured data (odometer, trim, color, stock, etc.).",
   "vehicles": [
@@ -640,11 +640,27 @@
       "price_currency": "CAD"
     },
     {
+      "name": "Dodge Charger 2027 for salein Maple Ridge",
+      "vin": "2C3CDARP7VR635337",
+      "url": "https://willyml1979-dotcom.github.io/maple-ridge-chrysler-jeep-dodge-mirror/new/47c5d23991f6.html",
+      "condition": "new",
+      "price": 78730.0,
+      "price_currency": "CAD"
+    },
+    {
       "name": "Jeep Grand Cherokee L 2027 for salein Maple Ridge",
       "vin": "1C4RJKAR4V8170416",
       "url": "https://willyml1979-dotcom.github.io/maple-ridge-chrysler-jeep-dodge-mirror/new/c30a7ab1be79.html",
       "condition": "new",
       "price": 74075.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Jeep Grand Wagoneer 2027 for salein Maple Ridge",
+      "vin": "1C4SJVAP5VS565645",
+      "url": "https://willyml1979-dotcom.github.io/maple-ridge-chrysler-jeep-dodge-mirror/new/0fb51e205ef1.html",
+      "condition": "new",
+      "price": 101385.0,
       "price_currency": "CAD"
     },
     {
@@ -661,6 +677,14 @@
       "url": "https://willyml1979-dotcom.github.io/maple-ridge-chrysler-jeep-dodge-mirror/new/72262a0cd164.html",
       "condition": "new",
       "price": 59885.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "RAM 2500 2027 for salein Maple Ridge",
+      "vin": "3C63R5EL8VG442635",
+      "url": "https://willyml1979-dotcom.github.io/maple-ridge-chrysler-jeep-dodge-mirror/new/4024010b09df.html",
+      "condition": "new",
+      "price": 123345.0,
       "price_currency": "CAD"
     },
     {
@@ -713,6 +737,72 @@
       "name": "Jeep Gladiator 2023 for salein Maple Ridge",
       "vin": "1C6JJTEG7PL540468",
       "url": "https://willyml1979-dotcom.github.io/maple-ridge-chrysler-jeep-dodge-mirror/new/2aa12adb71c1.html",
+      "condition": "new"
+    },
+    {
+      "name": "RAM 1500 2023 for salein Maple Ridge",
+      "vin": "1C6SRFVT1PN669810",
+      "url": "https://willyml1979-dotcom.github.io/maple-ridge-chrysler-jeep-dodge-mirror/new/739efb0d6541.html",
+      "condition": "new"
+    },
+    {
+      "name": "Buick Envision 2024 for salein Maple Ridge",
+      "vin": "LRBFZPE40RD035971",
+      "url": "https://willyml1979-dotcom.github.io/maple-ridge-chrysler-jeep-dodge-mirror/new/e0c1378b89d9.html",
+      "condition": "new"
+    },
+    {
+      "name": "Chrysler Pacifica 2024 for salein Maple Ridge",
+      "vin": "2C4RC3BG4RR193671",
+      "url": "https://willyml1979-dotcom.github.io/maple-ridge-chrysler-jeep-dodge-mirror/new/3769cf7fe81b.html",
+      "condition": "new"
+    },
+    {
+      "name": "Dodge Durango 2024 for salein Maple Ridge",
+      "vin": "1C4SDJCT5RC161609",
+      "url": "https://willyml1979-dotcom.github.io/maple-ridge-chrysler-jeep-dodge-mirror/new/525d3c3444f9.html",
+      "condition": "new"
+    },
+    {
+      "name": "Jeep Wrangler 2024 for salein Maple Ridge",
+      "vin": "1C4PJXAN2RW140169",
+      "url": "https://willyml1979-dotcom.github.io/maple-ridge-chrysler-jeep-dodge-mirror/new/162a0b754644.html",
+      "condition": "new"
+    },
+    {
+      "name": "Chevrolet 2025 for salein Maple Ridge",
+      "vin": "KL79MNSL9SB032546",
+      "url": "https://willyml1979-dotcom.github.io/maple-ridge-chrysler-jeep-dodge-mirror/new/8a454ba0f2ae.html",
+      "condition": "new"
+    },
+    {
+      "name": "Chevrolet TrailBlazer 2025 for salein Maple Ridge",
+      "vin": "KL79MNSL9SB032546",
+      "url": "https://willyml1979-dotcom.github.io/maple-ridge-chrysler-jeep-dodge-mirror/new/4f7b3609759d.html",
+      "condition": "new"
+    },
+    {
+      "name": "Ford Bronco 2025 for salein Maple Ridge",
+      "vin": "1FMDE7BH3SLA58504",
+      "url": "https://willyml1979-dotcom.github.io/maple-ridge-chrysler-jeep-dodge-mirror/new/492b45daf6a2.html",
+      "condition": "new"
+    },
+    {
+      "name": "Jeep Grand Cherokee L 2025 for salein Maple Ridge",
+      "vin": "1C4RJKAGXS8640569",
+      "url": "https://willyml1979-dotcom.github.io/maple-ridge-chrysler-jeep-dodge-mirror/new/5020dec32c4f.html",
+      "condition": "new"
+    },
+    {
+      "name": "Nissan Kicks Play 2025 for salein Maple Ridge",
+      "vin": "3N1CP5CV6SL498517",
+      "url": "https://willyml1979-dotcom.github.io/maple-ridge-chrysler-jeep-dodge-mirror/new/dfec4df43073.html",
+      "condition": "new"
+    },
+    {
+      "name": "Nissan Sentra 2025 for salein Maple Ridge",
+      "vin": "3N1AB8CV6SY372376",
+      "url": "https://willyml1979-dotcom.github.io/maple-ridge-chrysler-jeep-dodge-mirror/new/cbe9302759e7.html",
       "condition": "new"
     },
     {
@@ -1049,17 +1139,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2023 RAM 1500 ",
-      "vin": "1C6SRFVT1PN669810",
-      "url": "https://willyml1979-dotcom.github.io/maple-ridge-chrysler-jeep-dodge-mirror/new/739efb0d6541.html",
-      "year": 2023,
-      "make": "RAM",
-      "model": "1500",
-      "condition": "new",
-      "price": 43989.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2024 Buick Envision ",
       "vin": "LRBFZPE40RD035971",
       "url": "https://willyml1979-dotcom.github.io/maple-ridge-chrysler-jeep-dodge-mirror/used/e0c1378b89d9.html",
@@ -1067,17 +1146,6 @@
       "make": "Buick",
       "model": "Envision",
       "condition": "used",
-      "price": 37085.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2024 Buick Envision ",
-      "vin": "LRBFZPE40RD035971",
-      "url": "https://willyml1979-dotcom.github.io/maple-ridge-chrysler-jeep-dodge-mirror/new/e0c1378b89d9.html",
-      "year": 2024,
-      "make": "Buick",
-      "model": "Envision",
-      "condition": "new",
       "price": 37085.0,
       "price_currency": "CAD"
     },
@@ -1113,17 +1181,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2024 Chrysler Pacifica ",
-      "vin": "2C4RC3BG2RR188758",
-      "url": "https://willyml1979-dotcom.github.io/maple-ridge-chrysler-jeep-dodge-mirror/new/3769cf7fe81b.html",
-      "year": 2024,
-      "make": "Chrysler",
-      "model": "Pacifica",
-      "condition": "new",
-      "price": 45796.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2024 Dodge Durango ",
       "vin": "1C4SDJCT5RC161609",
       "url": "https://willyml1979-dotcom.github.io/maple-ridge-chrysler-jeep-dodge-mirror/used/525d3c3444f9.html",
@@ -1131,17 +1188,6 @@
       "make": "Dodge",
       "model": "Durango",
       "condition": "used",
-      "price": 46358.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2024 Dodge Durango ",
-      "vin": "1C4SDJCT5RC161609",
-      "url": "https://willyml1979-dotcom.github.io/maple-ridge-chrysler-jeep-dodge-mirror/new/525d3c3444f9.html",
-      "year": 2024,
-      "make": "Dodge",
-      "model": "Durango",
-      "condition": "new",
       "price": 46358.0,
       "price_currency": "CAD"
     },
@@ -1186,50 +1232,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2024 Jeep Wrangler ",
-      "vin": "1C4PJXAN2RW140169",
-      "url": "https://willyml1979-dotcom.github.io/maple-ridge-chrysler-jeep-dodge-mirror/new/162a0b754644.html",
-      "year": 2024,
-      "make": "Jeep",
-      "model": "Wrangler",
-      "condition": "new",
-      "price": 37049.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2025 Chevrolet Trax ",
-      "vin": "KL77LHE24SC163702",
-      "url": "https://willyml1979-dotcom.github.io/maple-ridge-chrysler-jeep-dodge-mirror/new/8a454ba0f2ae.html",
-      "year": 2025,
-      "make": "Chevrolet",
-      "model": "Trax",
-      "condition": "new",
-      "price": 20996.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2025 Chevrolet TrailBlazer ",
-      "vin": "KL79MNSL9SB032546",
-      "url": "https://willyml1979-dotcom.github.io/maple-ridge-chrysler-jeep-dodge-mirror/new/4f7b3609759d.html",
-      "year": 2025,
-      "make": "Chevrolet",
-      "model": "TrailBlazer",
-      "condition": "new",
-      "price": 24596.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2025 Chevrolet Trax ",
-      "vin": "KL77LHE24SC163702",
-      "url": "https://willyml1979-dotcom.github.io/maple-ridge-chrysler-jeep-dodge-mirror/new/abb0e4508ba7.html",
-      "year": 2025,
-      "make": "Chevrolet",
-      "model": "Trax",
-      "condition": "new",
-      "price": 20996.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2025 Chrysler Pacifica Limitedin Maple Ridge",
       "vin": "2C4RC1GG1SR570606",
       "url": "https://willyml1979-dotcom.github.io/maple-ridge-chrysler-jeep-dodge-mirror/used/bf7ae7c36d2b.html",
@@ -1237,72 +1239,6 @@
       "make": "Chrysler",
       "model": "Pacifica",
       "condition": "used"
-    },
-    {
-      "name": "2025 Ford Bronco ",
-      "vin": "1FMDE7BH3SLA58504",
-      "url": "https://willyml1979-dotcom.github.io/maple-ridge-chrysler-jeep-dodge-mirror/new/492b45daf6a2.html",
-      "year": 2025,
-      "make": "Ford",
-      "model": "Bronco",
-      "condition": "new",
-      "price": 47097.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2025 Infiniti QX60 ",
-      "vin": "5N1AL1FS8SC335966",
-      "url": "https://willyml1979-dotcom.github.io/maple-ridge-chrysler-jeep-dodge-mirror/new/3ba36f8684c0.html",
-      "year": 2025,
-      "make": "Infiniti",
-      "model": "QX60",
-      "condition": "new",
-      "price": 36996.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2025 Jeep Grand Cherokee L ",
-      "vin": "1C4RJKAGXS8640569",
-      "url": "https://willyml1979-dotcom.github.io/maple-ridge-chrysler-jeep-dodge-mirror/new/5020dec32c4f.html",
-      "year": 2025,
-      "make": "Jeep",
-      "model": "Grand Cherokee L",
-      "condition": "new",
-      "price": 39796.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2025 Jeep Wrangler ",
-      "vin": "1C4PJXAN5SW645824",
-      "url": "https://willyml1979-dotcom.github.io/maple-ridge-chrysler-jeep-dodge-mirror/new/ca9b942c753d.html",
-      "year": 2025,
-      "make": "Jeep",
-      "model": "Wrangler",
-      "condition": "new",
-      "price": 37086.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2025 Nissan Kicks Play ",
-      "vin": "3N1CP5CV4SL476550",
-      "url": "https://willyml1979-dotcom.github.io/maple-ridge-chrysler-jeep-dodge-mirror/new/dfec4df43073.html",
-      "year": 2025,
-      "make": "Nissan",
-      "model": "Kicks",
-      "condition": "new",
-      "price": 20868.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2025 Nissan Sentra ",
-      "vin": "3N1AB8CV6SY372376",
-      "url": "https://willyml1979-dotcom.github.io/maple-ridge-chrysler-jeep-dodge-mirror/new/cbe9302759e7.html",
-      "year": 2025,
-      "make": "Nissan",
-      "model": "Sentra",
-      "condition": "new",
-      "price": 24564.0,
-      "price_currency": "CAD"
     },
     {
       "name": "2025 Volkswagen Atlas Cross Sport ",
@@ -1563,6 +1499,17 @@
     },
     {
       "name": "New 2026 Jeep Cherokee All New | 800km Range | Cable Free Hybrid | Test Drive Todayin Maple Ridge",
+      "vin": "3C4PJMB26TT150686",
+      "url": "https://willyml1979-dotcom.github.io/maple-ridge-chrysler-jeep-dodge-mirror/new/2ee54d606157.html",
+      "year": 2026,
+      "make": "Jeep",
+      "model": "Cherokee",
+      "condition": "new",
+      "price": 58075.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "New 2026 Jeep Cherokee All New | 800km Range | Cable Free Hybrid | Test Drive Todayin Maple Ridge",
       "vin": "3C4PJMB22TT216201",
       "url": "https://willyml1979-dotcom.github.io/maple-ridge-chrysler-jeep-dodge-mirror/new/79fa3d8d33f7.html",
       "year": 2026,
@@ -1636,6 +1583,17 @@
       "model": "Cherokee",
       "condition": "new",
       "price": 47830.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "New 2026 Jeep Cherokee Limitedin Maple Ridge",
+      "vin": "3C4PJMB25TT281544",
+      "url": "https://willyml1979-dotcom.github.io/maple-ridge-chrysler-jeep-dodge-mirror/new/11d78dc989b2.html",
+      "year": 2026,
+      "make": "Jeep",
+      "model": "Cherokee",
+      "condition": "new",
+      "price": 57670.0,
       "price_currency": "CAD"
     },
     {
@@ -1812,6 +1770,17 @@
       "model": "Compass",
       "condition": "new",
       "price": 42920.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "New 2026 Jeep Gladiator Willysin Maple Ridge",
+      "vin": "1C6PJTAG7TL174411",
+      "url": "https://willyml1979-dotcom.github.io/maple-ridge-chrysler-jeep-dodge-mirror/new/5765a031a629.html",
+      "year": 2026,
+      "make": "Jeep",
+      "model": "Gladiator",
+      "condition": "new",
+      "price": 57995.0,
       "price_currency": "CAD"
     },
     {
